@@ -12,6 +12,7 @@
 - `Binder<T>`
 - クロージャの同一性とリアクティブプログラミングの話
 - 借用渡しとムーブ渡しの推論についてもう少し真面目に考える
+- let recとキャプチャと所有権
 - 帰ってきたEffect vs. mutable reference 問題
 - exit
 - OS-specific API
